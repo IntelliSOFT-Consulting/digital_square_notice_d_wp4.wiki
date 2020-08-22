@@ -1,0 +1,1 @@
+![](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d/blob/master/Integrated%20Approach1.png)
