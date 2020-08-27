@@ -8,6 +8,6 @@
 
 [Patient Resource](Patient-resource)
 
-[Encounter Resource] (Encounter-resource)
+[Encounter Resource](Encounter-resource)
 
 
