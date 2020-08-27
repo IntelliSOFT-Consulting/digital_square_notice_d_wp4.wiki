@@ -14,7 +14,7 @@ An FHIR profile allows you to author and publish a customized, more specific res
 For the purpose of the project, we've identified resources that will be used. These resources include:
 
 1. [Patient Resource](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Patient-Resource)
-2. [Encounter](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Encounter-Resource)
-3. [Observation](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Observation-Resource)
+2. [Encounter Resource](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Encounter-Resource)
+3. [Observation Resource](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Observation-Resource)
 
  
