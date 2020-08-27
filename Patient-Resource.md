@@ -75,16 +75,73 @@ Sample extension element for a person's address - address1
    ]
 }
 ``` 
-Generated from [OpenMrs fhir module](https://github.com/openmrs/openmrs-module-fhir2)
 
-## Supported Elements
-* Patient.id
-* Patient.identifier
-* Patient.name
-* Patient.active
-* Patient.gender
-* Patient.birthDate
-* Patient.deceased
-* Patient.address
-
-## 
+## Examples
+#### As JSON
+```json
+{
+   "resource":{
+      "resourceType":"Patient",
+      "id":"00155ad1-25a5-4172-981e-ff52783d1415",
+      "text":{
+         "status":"generated",
+         "div":"<div xmlns=\"http://www.w3.org/1999/xhtml\"><table class=\"hapiPropertyTable\"><tbody><tr><td>Id:</td><td>00155ad1-25a5-4172-981e-ff52783d1415</td></tr><tr><td>Identifier:</td><td><div>100D9X</div></td></tr><tr><td>Active:</td><td>true</td></tr><tr><td>Name:</td><td> Brian <b>JONES </b></td></tr><tr><td>Gender:</td><td>MALE</td></tr><tr><td>Birth Date:</td><td>14/03/1966</td></tr><tr><td>Deceased:</td><td>false</td></tr><tr><td>Address:</td><td><span>City8121 </span><span>State8121 </span><span>Country8121 </span></td></tr></tbody></table></div>"
+      },
+      "identifier":[
+         {
+            "id":"038f34c0-5b4b-4da3-8906-f3526ddaa053",
+            "extension":[
+               {
+                  "url":"http://fhir.openmrs.org/ext/patient/identifier#location",
+                  "valueReference":{
+                     "reference":"Location/8d6c993e-c2cc-11de-8d13-0010c6dffd0f",
+                     "type":"Location",
+                     "display":"Unknown Location"
+                  }
+               }
+            ],
+            "use":"official",
+            "type":{
+               "text":"OpenMRS ID"
+            },
+            "value":"100D9X"
+         }
+      ],
+      "active":true,
+      "name":[
+         {
+            "id":"428d25e0-e862-48b6-b48e-b35ee444c615",
+            "family":"Jones",
+            "given":[
+               "Brian"
+            ]
+         }
+      ],
+      "gender":"male",
+      "birthDate":"1966-03-14",
+      "deceasedBoolean":false,
+      "address":[
+         {
+            "id":"aa725a46-152e-44d3-9f03-b93d1b321548",
+            "extension":[
+               {
+                  "url":"http://fhir.openmrs.org/ext/address",
+                  "extension":[
+                     {
+                        "url":"http://fhir.openmrs.org/ext/address#address1",
+                        "valueString":"Address18121"
+                     }
+                  ]
+               }
+            ],
+            "use":"home",
+            "city":"City8121",
+            "state":"State8121",
+            "postalCode":"98121",
+            "country":"Country8121"
+         }
+      ]
+   }
+}
+```
+Examples/Samples generated using(from) [OpenMrs FHIR module](https://github.com/openmrs/openmrs-module-fhir2)
