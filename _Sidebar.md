@@ -6,4 +6,8 @@
 
 [FHIR Profiling](FHIR-profiling)
 
+[Patient Resource](Patient-resource)
+
+[Encounter Resource] (Encounter-resource)
+
 
