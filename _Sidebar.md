@@ -12,6 +12,6 @@
 
 [Observation Resource](Observation-resource)
 
-[Diagnostic Resource](Diagnostic-resource)
+[DiagnosticReport Resource](DiagnosticReport-resource)
 
 
