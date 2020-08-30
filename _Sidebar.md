@@ -10,4 +10,6 @@
 
 [Encounter Resource](Encounter-resource)
 
+[Diagnostic Resource](Diagnostic-resource)
+
 
