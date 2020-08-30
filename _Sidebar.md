@@ -10,6 +10,8 @@
 
 [Encounter Resource](Encounter-resource)
 
+[Observation Resource](Observation-resource)
+
 [Diagnostic Resource](Diagnostic-resource)
 
 
