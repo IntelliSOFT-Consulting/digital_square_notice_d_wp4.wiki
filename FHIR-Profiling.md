@@ -16,5 +16,6 @@ For the purpose of the project, we've identified resources that will be used. Th
 1. [Patient Resource](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Patient-Resource)
 2. [Encounter Resource](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Encounter-Resource)
 3. [Observation Resource](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Observation-Resource)
+4. [Diagnostic Resource](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Diagnostic-Resource)
 
  
