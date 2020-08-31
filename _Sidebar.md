@@ -6,12 +6,10 @@
 
 [FHIR Profiling](FHIR-profiling)
 
-[Patient Resource](Patient-resource)
+>[Patient Resource](Patient-resource)
 
-[Encounter Resource](Encounter-resource)
+>[Encounter Resource](Encounter-resource)
 
-[Observation Resource](Observation-resource)
+>[Observation Resource](Observation-resource)
 
-[DiagnosticReport Resource](DiagnosticReport-resource)
-
-
+>[DiagnosticReport Resource](DiagnosticReport-resource)
