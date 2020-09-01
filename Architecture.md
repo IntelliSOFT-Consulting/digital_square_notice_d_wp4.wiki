@@ -20,7 +20,7 @@ This module already exists as an OpenMRS artefact and is actively under developm
 
 ***
 
-The interoperability layer will sit at the heart of data exchange. It will receive transactions from the Bahmni POC instances and relay them to the Shared Health Record. Open Health Information Mediator(OpenHIM), a reference IOL application, will be used for this purpose. We will leverage the [OpenHIM Mapping Mediator](https://github.com/jembi/openhim-mediator-mapping) to perform any necessary validations and transformations before sending data to the Shared Health Record.
+The interoperability layer will sit at the heart of data exchange. It will receive transactions from the Bahmni POC instances and relay them to a longitudinal client record residing in the Shared Health Record. [Open Health Information Mediator(OpenHIM)](http://openhim.org/), a reference IOL application, will be used for this purpose. We will leverage the [OpenHIM Mapping Mediator](https://github.com/jembi/openhim-mediator-mapping) to perform any necessary validations and transformations before sending data to the Shared Health Record.
 
     
 **HAPI FHIR Server**
