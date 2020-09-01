@@ -1,5 +1,5 @@
-![](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d/blob/master/Integrated%20Approach1.png)
-This first iteration of the architecture depicts how longitudinal client data will be retrieved from an instance of Bahmni and sent to a Shared Health Record residing on a Hapi FHIR server via an Interoperability Layer. The HAPI FHIR server will serve as a repository for Shared Health Records as well as FHIR MEASURE resources that will be used for computing the reporting indicators (TX_PVLS in this case).
+The architecture has been designed to support an integrated approach to patient-level indicator reporting. In this setup, different types of Point of care systems that are able to share patient-level data via FHIR can participate by sending data to a shared health record. Our focus, however, is on Bahmni as a Point of Care System.
+![](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d/blob/master/Integrated%20Approach1.png)This first iteration of the architecture depicts how longitudinal client data will be retrieved from an instance of Bahmni and sent to a Shared Health Record residing on a Hapi FHIR server via an Interoperability Layer. The HAPI FHIR server will serve as a repository for Shared Health Records as well as FHIR MEASURE resources that will be used for computing the reporting indicators (TX_PVLS in this case).
 
 Below are the main components of the Architecture:
 
