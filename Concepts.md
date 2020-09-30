@@ -19,3 +19,5 @@ The most important data element for the calculation of the TX_PVLS indicator is 
 > **UUID:** _856AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA_
 
 > **ConceptId:** _856_
+
+> **Mappings:** _SNOMED-CT Code: 315124004_
