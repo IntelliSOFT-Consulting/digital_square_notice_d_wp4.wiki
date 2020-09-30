@@ -13,3 +13,5 @@
 >[Observation Resource](Observation-resource)
 
 >[DiagnosticReport Resource](DiagnosticReport-resource)
+
+[Concepts](Concepts)
