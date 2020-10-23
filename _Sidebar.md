@@ -15,3 +15,7 @@
 >[DiagnosticReport Resource](DiagnosticReport-resource)
 
 [Concepts](Concepts)
+
+[HIE MOdule](HIE-Module)
+
+[OpenHIM](Open-HIM)
