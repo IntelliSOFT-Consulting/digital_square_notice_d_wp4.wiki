@@ -1,0 +1,1 @@
+![HIE Module architecture](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/Module%20Architecture.png)
