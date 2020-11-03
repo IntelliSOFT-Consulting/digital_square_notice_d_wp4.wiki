@@ -16,6 +16,7 @@
 
 [Concepts](Concepts)
 
+[HIE Setup](HIE-Setup)
+
 [HIE Module](HIE-Module)
 
-[OpenHIM](Open-HIM)
