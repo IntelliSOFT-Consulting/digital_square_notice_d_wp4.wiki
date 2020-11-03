@@ -18,10 +18,10 @@ URL: http://45.33.84.72:9000/
 username: root@openhim.org 
 password: Dsquare@1234
 
-## OpenEMPI:
+## OpenCR:
 
 Version:
  
-URL: http://45.33.84.72:8081/ 
-username: admin
-password: admin
+URL: https://45.33.84.72:3000/crux/
+username:  root@intrahealth.org
+password: intrahealth
