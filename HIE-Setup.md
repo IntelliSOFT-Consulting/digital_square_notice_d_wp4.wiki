@@ -4,14 +4,49 @@ The HIE Setup consists of an OpenHIM instance that receives requests as FHIR bun
 
 ![IPLIR HIE Workflow](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/IPLIR%20HIE%20Workflow.png)
 
-# Source codes
+# Communicating with OpenHIM
+
+The end-points below have been configured on OpenHIM to support the overall workflow. They all use basic authentication.
+
+> Username: fhir 
+
+> password: 1234 
+
+## Add patient
+URL: http://45.33.84.72:5001/fhir/patient
+
+Http Method: POST
+
+Request body type: JSON
+
+FHIR Resource type: [Patient Resource](https://www.hl7.org/fhir/patient.html)
+
+## Add encounter
+URL: http://45.33.84.72:5001/fhir/encounter
+
+Http Method: POST
+
+Request body type: JSON
+
+FHIR Resource type: [Patient Resource](http://hl7.org/fhir/R4/Encounter.html)
+
+## Add observation
+URL: http://45.33.84.72:5001/fhir/observation
+
+Http Method: POST
+
+Request body type: JSON
+
+FHIR Resource type: [Observation Resource](http://hl7.org/fhir/R4/Observation.html)
+
+# Source code
 
 OpenCR: https://github.com/IntelliSOFT-Consulting/client-registry
-
-OpenHIM & OpenCR Docker:
-https://github.com/IntelliSOFT-Consulting/dsquare-openhim-opencr-docker
  
 OpenHIM's metadata Mapping mediator
 https://github.com/IntelliSOFT-Consulting/openhim-mediator-mapping
+
+OpenHIM & OpenCR Docker:
+https://github.com/IntelliSOFT-Consulting/dsquare-openhim-opencr-docker
 
 
