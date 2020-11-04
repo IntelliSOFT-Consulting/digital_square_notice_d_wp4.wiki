@@ -39,6 +39,9 @@ Request body type: JSON
 
 FHIR Resource type: [Observation Resource](http://hl7.org/fhir/R4/Observation.html)
 
+### Postman collection
+
+https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/IPLIR.postman_collection.json
 # Source code
 
 OpenCR: https://github.com/IntelliSOFT-Consulting/client-registry
