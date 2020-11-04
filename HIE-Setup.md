@@ -10,7 +10,7 @@ The end-points below have been configured on OpenHIM to support the overall work
 
 > Username: fhir 
 
-> password: 1234 
+> password: 12345
 
 ## Add patient
 URL: http://45.33.84.72:5001/fhir/patient
