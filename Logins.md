@@ -25,3 +25,10 @@ Version:
 URL: https://45.33.84.72:3000/crux/
 username:  root@intrahealth.org
 password: intrahealth
+
+## SHR:
+
+Version
+URL: 
+username:  
+password: 
