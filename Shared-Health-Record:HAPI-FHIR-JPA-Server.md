@@ -3,6 +3,14 @@ Shared health record repository
 
 Access via http://45.33.84.72:8095
 
+### Source code
+
+HAPI FHIR JPA Server https://github.com/IntelliSOFT-Consulting/hapi-fhir-jpaserver-starter
+
+KeyCloak dockerfiles https://github.com/IntelliSOFT-Consulting/hpi-fhir-jpa-keycloak-docker
+
+Keycloak code https://github.com/IntelliSOFT-Consulting/hapi-fhir-authentication
+
 ## Security
 The [HAPI FHIR JPA Server](https://github.com/hapifhir/hapi-fhir-jpaserver-starter) is secured using Oauth2 and [Interceptor framework](https://hapifhir.io/hapi-fhir/docs/security/introduction.html) using [keycloak](https://www.keycloak.org/) and [OpenID](https://openid.net/connect/)
 
