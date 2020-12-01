@@ -20,3 +20,5 @@
 
 [HIE Module](HIE-Module)
 
+[Shared health record](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Shared-Health-Record:HAPI-FHIR-JPA-Server)
+
