@@ -12,7 +12,7 @@ If there is more than one VL test during the last 12 months, report the most rec
 The most important data element for the calculation of the TX_PVLS indicator is the _Viral Load_ result. It can be found in the CIEL Concept dictionary described as follows:
 > **Link**: [https://openconceptlab.org/orgs/CIEL/sources/CIEL/concepts/856/5f4ccc0d74a78800019f2f82/details/](https://openconceptlab.org/orgs/CIEL/sources/CIEL/concepts/856/5f4ccc0d74a78800019f2f82/details/)
 
-> **Fully specified name:** _HIV VIRAL LOAD   FULLY_SPECIFIED   [en]_ 
+> **Fully specified name:** _HIV VIRAL LOAD   [en]_ 
 
 > **Description:** _This is a measure of the number of copies/ml of DNA/RNA in patients with HIV.   [en]_
 
