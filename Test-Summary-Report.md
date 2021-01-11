@@ -1,4 +1,3 @@
-# Test Summary Report
 ### Introduction 
 The Notice D Bahmni Support for Patient-Indicator Level Reporting system testing was guided by the QA Scope Of Work and the work done between August 2020 to November 2020 which entailed setting up and configuring the Point Of Care(Bahmni) and various HIE components that would facilitate collection of the relevant patient data and eventually the calculation of the TX_PVLS indicator.  End to end testing of the systems was conducted focussing on the items captured in the Scope of Work.
 
