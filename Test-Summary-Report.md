@@ -28,7 +28,8 @@ Clinical encounters: Confirm that clinical observations (HIV Viral Loads) are be
 The defects encountered during execution were identified and logged in the Bug Report Documents. To ease tracking of the bugs’ status throughout the testing cycle, a status field is provided and updated as relevant during testing and development.
 
 ### Findings
-3.1 Final Defect Summary
+#### Final Defect Summary
+The following bugs were encountered during test execution and currently being worked on by the development team:  
 1. The system has form fields in a foreign language - Open
 2. OpenCR - Not getting results on OpenCR when searching for patients that have been created in Bahmni - Open
 3. HAPI FHIR - Viral load responses not appearing - Open
