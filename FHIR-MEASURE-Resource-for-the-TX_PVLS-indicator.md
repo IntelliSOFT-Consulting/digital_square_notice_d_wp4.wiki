@@ -6,11 +6,11 @@ Define a FHIR Measure resource for calculating the [TX_PVLS](https://github.com/
 
 The quality measure resource definition is based on the [Quality Measure implementation guide](http://hl7.org/fhir/us/cqfmeasures/index.html) for representing electronic Clinical QUality MEasures (eCQMs) using the FHIR clinical Reasoning Module and Clinical Quality Language (CQL). 
 
-The measure resource will represent a structured, computable definition of the TX_PVLS indicator
+The Measure resource will represent a structured, computable definition of the TX_PVLS indicator
 
 It is an experimental FHIR measure resource and an important component of the Proof of Concept Patient-level indicator reporting work.
 
-The measure resource will be stored in a FHIR data store (SHR) and consists of the following components:  
+The Measure resource will be stored in a FHIR data store (SHR) and consists of the following components:  
 
 # Quality Measure resource
 
@@ -86,10 +86,17 @@ https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/maste
 
 # Accessing the resource
 
-The resource has been published in the Shared Health Records instance (FHIR data store). To access the resource from the server, send the following POST request
-    GET http://45.33.84.72:8095/$measure
+The resource has been published in the Shared Health Records instance of the PLIR project (FHIR data store). To access the resource, send the following http GET request
+
+    REQUEST
+    GET http://45.33.84.72:8095/fhir/Measure
+
+    HTTP HEADERS
+    Accept-Charset: utf-8
+
+    Accept: application/fhir+xml;q=1.0, application/fhir+json;q=1.0, application/xml+fhir;q=0.9, application/json+fhir;
 
 # Library resource
 
-This resource will be used in conjunction with a Library resource which will contain CQL definition
+This resource will be used in conjunction with a Library resource which will contain the Clinical Quality Language (CQL) definition.
 
