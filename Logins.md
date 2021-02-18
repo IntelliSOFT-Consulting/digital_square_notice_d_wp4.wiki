@@ -14,7 +14,7 @@ Password: Admin123
 
 Version:
 
-URL: http://ds.nd.hie.intellisoftkenya.com:9000/
+URL: https://ds.nd.hie.intellisoftkenya.com:9000/
 username: root@openhim.org 
 password: Dsquare@1234
 
