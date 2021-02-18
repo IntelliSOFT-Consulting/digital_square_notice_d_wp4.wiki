@@ -4,7 +4,7 @@ The information below is about logins to all the systems participating in this p
 
 Version:  0.92-189
 
-URL: http://45.79.145.179/
+URL: https://ds.nd.bahmni.intellisoftkenya.com/
 Username: superman
 Password: Admin123
 
