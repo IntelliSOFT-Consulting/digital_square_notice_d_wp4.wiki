@@ -22,7 +22,7 @@ docker run -d -p 8080:8080 cqf-ruler:latest
 ```
 
 
-## CQL Source
+## CQL Source Code
 
 [https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/CQL/TxPVLS.cql](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/CQL/TxPVLS.cql)
 
@@ -63,7 +63,7 @@ define Denominator:
     "Initial Population"
 ```
 
-NOTE: To make use of this script, one is required to base64 encode the contents of the source file (.cql file) and add it to the [Library Resource](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Library/TxPVLS-Library.json) as demonstrated [here](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Library/TxPVLS-Library.json) 
+NOTE: To make use of this script, one is required to encode to Base64 the contents of the source file (.cql file) and add it to the [Library Resource](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Library/TxPVLS-Library.json) as demonstrated [here](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Library/TxPVLS-Library.json) 
 
 
 ## Loading Resources
@@ -71,3 +71,13 @@ NOTE: To make use of this script, one is required to base64 encode the contents 
 To evalute and obtain a measure report from a FHIR HAPI Server. You are required to load the resources to the server.
 
 We can make HTTP PUT requests to upload
+
+
+## Quality Measure Processing
+
+Run the measure using the request format outlined below. For example the following is a request to calculate the measure between 2018-01-01  and 2018-12-31
+
+```
+{BASE_URL}/Measure/TxPVLS/$evaluate-measure?periodStart=2018-01-01&periodEnd=2018-12-31
+```
+
