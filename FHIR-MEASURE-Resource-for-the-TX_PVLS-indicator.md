@@ -4,15 +4,15 @@ Define a FHIR Measure resource for calculating the [TX_PVLS](https://github.com/
  
 # Methodology
 
-The quality measure resource definition is based on the [Quality Measure implementation guide](http://hl7.org/fhir/us/cqfmeasures/index.html) for representing electronic Clinical QUality MEasures (eCQMs) using the FHIR clinical Reasoning Module and Clinical Quality Language (CQL). 
+The quality measure resource definition is based on the [Quality Measure implementation guide](http://hl7.org/fhir/us/cqfmeasures/index.html) for representing Electronic Clinical Quality Measures (eCQMs) using the FHIR clinical Reasoning Module and Clinical Quality Language (CQL). 
 
 The Measure resource will represent a structured, computable definition of the TX_PVLS indicator
 
-It is an experimental FHIR measure resource and an important component of the Proof of Concept Patient-level indicator reporting work.
+It is an experimental FHIR Measure resource and an important component of the Proof of Concept Patient-level indicator reporting work.
 
 The Measure resource will be stored in a FHIR data store (SHR) and consists of the following components:  
 
-# [Quality Measure Resource](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Measure/TxPVLS-Measure.json)
+# Quality Measure Resource
 
 [https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Measure/TxPVLS-Measure.json](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Measure/TxPVLS-Measure.json)
 
@@ -109,7 +109,7 @@ The resource has been published in the Shared Health Records instance of the PLI
 
     Accept: application/fhir+xml;q=1.0, application/fhir+json;q=1.0, application/xml+fhir;q=0.9, application/json+fhir;
 ```
-# [Library resource](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Library/TxPVLS-Library.json)
+# Library Resource
 
 [https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Library/TxPVLS-Library.json](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Library/TxPVLS-Library.json)
 
