@@ -101,20 +101,19 @@ The Measure resource will be stored in a FHIR data store (SHR) and consists of t
 The resource has been published in the Shared Health Records instance of the PLIR project (FHIR data store). To access the resource, send the following http GET request
 
 ```
-    REQUEST
-    GET http://45.33.84.72:8095/fhir/Library/TxPVLS
+    REQUEST:
+    	GET http://45.33.84.72:8095/fhir/Library/TxPVLS
 
-    HTTP HEADERS
-    Accept-Charset: utf-8
+    HTTP HEADERS:
+    	Accept-Charset: utf-8
+    	Accept: application/fhir+xml;q=1.0, application/fhir+json;q=1.0, application/xml+fhir;q=0.9, application/json+fhir;
 
-    Accept: application/fhir+xml;q=1.0, application/fhir+json;q=1.0, application/xml+fhir;q=0.9, application/json+fhir;
 ```
 # Library Resource
 
 [https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Library/TxPVLS-Library.json](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/resources/Library/TxPVLS-Library.json)
 
 This resource will be used in conjunction with a Library resource which will contain the Clinical Quality Language (CQL) definition.
-
 
 
 ```
