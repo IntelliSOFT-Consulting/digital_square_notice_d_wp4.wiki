@@ -22,8 +22,10 @@
 
 [Shared health record](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Shared-Health-Record:HAPI-FHIR-JPA-Server)
 
-[FHIR Measure Resource](FHIR-MEASURE-Resource-for-the-TX_PVLS-indicator)
+[Indicator calculation]
 
-[FHIR Library Resource](FHIR-MEASURE-Resource-for-the-TX_PVLS-indicator)
+>[FHIR Measure Resource](FHIR-MEASURE-Resource-for-the-TX_PVLS-indicator)
 
-[CQL Library](TX_PVLS-CQL-Library)
+>[FHIR Library Resource](FHIR-MEASURE-Resource-for-the-TX_PVLS-indicator)
+
+>[CQL Library](TX_PVLS-CQL-Library)
