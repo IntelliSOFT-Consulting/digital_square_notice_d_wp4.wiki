@@ -18,14 +18,6 @@
 
 > [HIE Setup](HIE-Setup)
 
-[Testing the Indicator calculation](#)
-
-> [Setting up from scratch](#)
-
-> [Using our demo servers](#)
-
-
-
 > [HIE Module](HIE-Module)
 
 > [Shared health record](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Shared-Health-Record:HAPI-FHIR-JPA-Server)
@@ -39,3 +31,9 @@
 >[FHIR Library Resource](FHIR-MEASURE-Resource-for-the-TX_PVLS-indicator)
 
 >[CQL Library](TX_PVLS-CQL-Library)
+
+[Testing the Indicator calculation](#)
+
+> [Setting up from scratch](#)
+
+> [Using our demo servers](#)
