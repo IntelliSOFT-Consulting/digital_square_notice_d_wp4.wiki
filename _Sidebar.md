@@ -14,15 +14,17 @@
 
 >[DiagnosticReport Resource](DiagnosticReport-resource)
 
-[Concepts](Concepts)
+[Support for longitudinal patient data extraction](#) 
 
-[HIE Setup](HIE-Setup)
+> [HIE Setup](HIE-Setup)
 
-[HIE Module](HIE-Module)
+> [HIE Module](HIE-Module)
 
-[Shared health record](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Shared-Health-Record:HAPI-FHIR-JPA-Server)
+> [Shared health record](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/wiki/Shared-Health-Record:HAPI-FHIR-JPA-Server
 
 [TxPVLS Indicator calculation](#)
+
+>[Concepts](Concepts)
 
 >[FHIR Measure Resource](FHIR-MEASURE-Resource-for-the-TX_PVLS-indicator)
 
