@@ -7,7 +7,10 @@ Place content here
 
 # Setup process
 
-1. Clone the openmrs-fhir-analytics from the openmrs repository. Use the following url “https://github.com/mozzy11/openmrs-fhir-analytics”
+1. Clone the openmrs-fhir-analytics from the openmrs repository.
+
+   Use the following url “https://github.com/mozzy11/openmrs-fhir-analytics”
+
 2. Use the commands “mvn clean install” to clean and compile the “openmrs-fhir-analytics” module. 
    * Make sure that the process is complete and without errors.
 3. Download the latest version of openmrs-fhir-module from the openmrs addons. Use the following url to access the the openmrs addons 
@@ -34,6 +37,8 @@ Place content here
   _  ** CREATE USER 'yourdatabaseUser'@'%' IDENTIFIED BY 'yourdatabaseUserPassword';    **_
     _**GRANT ALL PRIVILEGES ON *.* TO 'yourdatabaseUser'@'%'  WITH GRANT OPTION;**_
     _**FLUSH PRIVILEGES;**_
+
+
 * Restart the mysql service: run  this command service mysqld restart
 Make sure that you are able to login to mysql remotely with your newly created user.  You can test this using the following command:
      * mysql -u yourdatabaseUser  -p -P 3306 --protocol=TCP -h yourserverIP
