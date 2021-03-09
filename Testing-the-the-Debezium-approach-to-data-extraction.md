@@ -40,8 +40,11 @@ Place content here
 
 * Restart the mysql service: run  this command service mysqld restart
 Make sure that you are able to login to mysql remotely with your newly created user.  You can test this using the following command:
+
      * mysql -u yourdatabaseUser  -p -P 3306 --protocol=TCP -h yourserverIP
+
 Running the streaming pipeline:
+
      * Pass your custom parameters on the console with the following command on your streaming pipeline.
           
            mvn compile exec:java -pl streaming-binlog \
