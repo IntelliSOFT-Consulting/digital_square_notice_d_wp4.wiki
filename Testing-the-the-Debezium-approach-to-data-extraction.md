@@ -61,7 +61,7 @@ Running the streaming pipeline:
 
 # Testing process
 
-* After firing the openmrs-fhir-analytics using the parameters specified above, access the HAPI FHIR server using the url “_**http://localhost:8098/fhir**_”  passed as a parameter using the ‘_**--fhirSinkPat**_h’
+* After firing the openmrs-fhir-analytics using the parameters specified above, access the HAPI FHIR server using the url “http://localhost:8098/fhir”  passed as a parameter using the ‘--fhirSinkPath’
 * On your Bahmni instance register a patient and watch out for logs in the openmrs-fhir-analytics. Also check on your HAPI-FHIR-server and 
   search for the newly registered person.
 
