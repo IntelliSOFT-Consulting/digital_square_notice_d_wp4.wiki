@@ -7,15 +7,18 @@ Place content here
 
 # Setup process
 
-Clone the openmrs-fhir-analytics from the openmrs repository. Use the following url “https://github.com/mozzy11/openmrs-fhir-analytics”
-Use the commands “mvn clean install” to clean and compile the “openmrs-fhir-analytics” module. 
-Make sure that the process is complete and without errors.
-Download the latest version of openmrs-fhir-module from the openmrs addons. Use the following url to access the the openmrs addons https://addons.openmrs.org/show/org.openmrs.module.openmrs-fhir-module
-Upload the openmrs-fhir-module in bahmni modules and restart the Bahmni service.  To do this follow the steps below. 
-Uploading the module in Bahmni: This process should be done on the server, navigate to “/opt/openmrs/modules” and place your openmrs-fhir-module in that location.
-Restart your openmrs service using the command “systemctl restart openmrs.service”
- In  your Bahmni instance navigate to the backend i.e openmrs using the “https:/yourURL/openmrs” and navigate to the Modules interface under administration and check whether the module is running.
-Enable binary replication log and set the prefix, expiration and log format.  
+1. Clone the openmrs-fhir-analytics from the openmrs repository. Use the following url “https://github.com/mozzy11/openmrs-fhir-analytics”
+2. Use the commands “mvn clean install” to clean and compile the “openmrs-fhir-analytics” module. 
+   * Make sure that the process is complete and without errors.
+3. Download the latest version of openmrs-fhir-module from the openmrs addons. Use the following url to access the the openmrs addons 
+   * https://addons.openmrs.org/show/org.openmrs.module.openmrs-fhir-module
+4. Upload the openmrs-fhir-module in bahmni modules and restart the Bahmni service.  To do this follow the steps below. 
+   * Uploading the module in Bahmni: This process should be done on the server, navigate to “/opt/openmrs/modules” and place your openmrs- 
+     fhir-module in that location.
+   * Restart your openmrs service using the command “systemctl restart openmrs.service”
+   * In  your Bahmni instance navigate to the backend i.e openmrs using the “https:/yourURL/openmrs” and navigate to the Modules interface 
+     under administration and check whether the module is running.
+5. Enable binary replication log and set the prefix, expiration and log format.  
 Locate your my.cnf (centos:  /etc/my.cnf) file and add the following lines. 
 server-id         = 223344
 log_bin           = mysql-bin
