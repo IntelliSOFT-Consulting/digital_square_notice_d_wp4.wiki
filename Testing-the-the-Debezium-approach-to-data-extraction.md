@@ -19,32 +19,33 @@ Place content here
    * In  your Bahmni instance navigate to the backend i.e openmrs using the “https:/yourURL/openmrs” and navigate to the Modules interface 
      under administration and check whether the module is running.
 5. Enable binary replication log and set the prefix, expiration and log format.  
-Locate your my.cnf (centos:  /etc/my.cnf) file and add the following lines. 
-server-id         = 223344
-log_bin           = mysql-bin
-expire_logs_days  = 1
-binlog_format     = row
-If you are using a remote Bahmni instance make sure that the mysql database allows remote connections and a user exists for remote connections with all the read/write permissions. 
-Run the following command in your mysql instance and specify the user and the login password.
-CREATE USER 'yourdatabaseUser'@'%' IDENTIFIED BY 'yourdatabaseUserPassword';    
-GRANT ALL PRIVILEGES ON *.* TO 'yourdatabaseUser'@'%'  WITH GRANT OPTION;
-FLUSH PRIVILEGES;
-Restart the mysql service: run  this command service mysqld restart
+   * Locate your my.cnf (centos:  /etc/my.cnf) file and add the following lines. 
+     _**server-id = 223344**_
+     _**log_bin = mysql-bin**_
+     _**expire_logs_days = 1**_
+     _**binlog_format = row**_
+**Note:** If you are using a remote Bahmni instance make sure that the mysql database allows remote connections and a user exists for remote 
+  connections with all the read/write permissions. 
+* Run the following command in your mysql instance and specify the user and the login password.
+  _  ** CREATE USER 'yourdatabaseUser'@'%' IDENTIFIED BY 'yourdatabaseUserPassword';    **_
+    _**GRANT ALL PRIVILEGES ON *.* TO 'yourdatabaseUser'@'%'  WITH GRANT OPTION;**_
+    _**FLUSH PRIVILEGES;**_
+* Restart the mysql service: run  this command service mysqld restart
 Make sure that you are able to login to mysql remotely with your newly created user.  You can test this using the following command:
-mysql -u yourdatabaseUser  -p -P 3306 --protocol=TCP -h yourserverIP
+* mysql -u yourdatabaseUser  -p -P 3306 --protocol=TCP -h yourserverIP
 Running the streaming pipeline:
-Pass your custom parameters on the console with the following command on your streaming pipeline.
-mvn compile exec:java -pl streaming-binlog \
-   -Dexec.args="--databaseHostName= …………  \
-   --databaseUser= ………..  --databasePassword= ………. \
-   --databaseSchema=openmrs \
-   --databasePort=3306 \
-   --openmrsUserName=superman --openmrsPassword=Admin123 \
-   --openmrsServerUrl=https://…………….../openmrs \
-   --openmrsfhirBaseEndpoint=/ws/fhir2/R4 \
-   --snapshotMode=when_needed \
-   --fhirSinkPath=http://localhost:8098/fhir  \
-   --sinkUserName=hapi --sinkPassword=hapi"
+* Pass your custom parameters on the console with the following command on your streaming pipeline.
+  **  mvn compile exec:java -pl streaming-binlog \**
+       **-Dexec.args="--databaseHostName= …………  \**
+       **--databaseUser= ………..  --databasePassword= ………. \**
+       **--databaseSchema=openmrs \**
+       **--databasePort=3306 \**
+       **--openmrsUserName=superman --openmrsPassword=Admin123 \**
+       **--openmrsServerUrl=https://…………….../openmrs \**
+       **--openmrsfhirBaseEndpoint=/ws/fhir2/R4 \**
+       **--snapshotMode=when_needed \**
+       **--fhirSinkPath=http://localhost:8098/fhir  \**
+       **--sinkUserName=hapi --sinkPassword=hapi"**
 
 # Testing process
 
