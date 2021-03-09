@@ -1,6 +1,11 @@
 # Overview
 
-Place content here
+* The goal of the debezium-based streaming mode is to provide real-time downstream consumption of incremental updates, even for operations 
+  that were performed outside OpenMRS API, e.g., data cleaning, module operations, and data syncing/migration. 
+* It captures incremental updates from the MySQL database binlog then streams both FHIR and non-FHIR data for downstream consumption. 
+* It is not based on Hibernate Interceptor or Event Module; therefore, all events are captured from day 0 and can be used independently 
+  without the need for a batch pipeline. It guarantees tolerance to failure such that when the application is restarted or crashed, the 
+  pipeline will resume from the last processed offset.
 
 # Architecture
 ![](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/blob/master/Integrated%20Approach%20using%20Debezium.png)
