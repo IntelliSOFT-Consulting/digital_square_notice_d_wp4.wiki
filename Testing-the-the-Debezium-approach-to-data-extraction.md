@@ -20,10 +20,13 @@ Place content here
      under administration and check whether the module is running.
 5. Enable binary replication log and set the prefix, expiration and log format.  
    * Locate your my.cnf (centos:  /etc/my.cnf) file and add the following lines. 
-     _**server-id = 223344**_
-     _**log_bin = mysql-bin**_
-     _**expire_logs_days = 1**_
-     _**binlog_format = row**_
+
+            server-id         = 223344
+            log_bin           = mysql-bin
+            expire_logs_days  = 1
+            binlog_format     = row
+
+
 **Note:** If you are using a remote Bahmni instance make sure that the mysql database allows remote connections and a user exists for remote 
   connections with all the read/write permissions. 
 * Run the following command in your mysql instance and specify the user and the login password.
