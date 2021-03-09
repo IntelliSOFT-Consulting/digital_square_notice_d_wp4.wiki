@@ -27,16 +27,17 @@ Place content here
 **Note:** If you are using a remote Bahmni instance make sure that the mysql database allows remote connections and a user exists for remote 
   connections with all the read/write permissions. 
 * Run the following command in your mysql instance and specify the user and the login password.
+
   _  ** CREATE USER 'yourdatabaseUser'@'%' IDENTIFIED BY 'yourdatabaseUserPassword';    **_
     _**GRANT ALL PRIVILEGES ON *.* TO 'yourdatabaseUser'@'%'  WITH GRANT OPTION;**_
     _**FLUSH PRIVILEGES;**_
 * Restart the mysql service: run  this command service mysqld restart
 Make sure that you are able to login to mysql remotely with your newly created user.  You can test this using the following command:
-* mysql -u yourdatabaseUser  -p -P 3306 --protocol=TCP -h yourserverIP
+     * mysql -u yourdatabaseUser  -p -P 3306 --protocol=TCP -h yourserverIP
 Running the streaming pipeline:
-* Pass your custom parameters on the console with the following command on your streaming pipeline.
+     * Pass your custom parameters on the console with the following command on your streaming pipeline.
           
-* mvn compile exec:java -pl streaming-binlog \
+           mvn compile exec:java -pl streaming-binlog \
              -Dexec.args="--databaseHostName= …………  \
              --databaseUser= ………..  --databasePassword= ………. \
              --databaseSchema=openmrs \**
