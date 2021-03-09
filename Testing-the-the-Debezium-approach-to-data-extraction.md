@@ -34,10 +34,9 @@ Place content here
   connections with all the read/write permissions. 
 * Run the following command in your mysql instance and specify the user and the login password.
 
-  _  ** CREATE USER 'yourdatabaseUser'@'%' IDENTIFIED BY 'yourdatabaseUserPassword';    **_
-    _**GRANT ALL PRIVILEGES ON *.* TO 'yourdatabaseUser'@'%'  WITH GRANT OPTION;**_
-    _**FLUSH PRIVILEGES;**_
-
+       CREATE USER 'yourdatabaseUser'@'%' IDENTIFIED BY 'yourdatabaseUserPassword'; 
+       GRANT ALL PRIVILEGES ON *.* TO 'yourdatabaseUser'@'%'  WITH GRANT OPTION;
+       FLUSH PRIVILEGES;
 
 * Restart the mysql service: run  this command service mysqld restart
 Make sure that you are able to login to mysql remotely with your newly created user.  You can test this using the following command:
