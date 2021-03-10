@@ -18,7 +18,7 @@ Run the measure using the request URL and params outlined below to obtain a Meas
 A simple GET request should yield the Measure Report
 
 ```
-http://http://45.79.249.220:8888/cqf-ruler-r4/fhir/Measure/TxPVLS/$evaluate-measure?periodStart=2018-01-01&periodEnd=2018-12-31
+http://45.79.249.220:8888/cqf-ruler-r4/fhir/Measure/TxPVLS/$evaluate-measure?periodStart=2018-01-01&periodEnd=2018-12-31
 
 ```
 
