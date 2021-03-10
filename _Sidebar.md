@@ -32,7 +32,7 @@
 
 >[CQL Library](TX_PVLS-CQL-Library)
 
-[Testing the Indicator calculation](#)
+[Testing the Indicator calculation](Testing-Guide)
 
 > [Setting up from scratch](#)
 
