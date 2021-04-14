@@ -32,8 +32,10 @@
 
 >[CQL Library](TX_PVLS-CQL-Library)
 
-[Testing the Indicator calculation](Testing-Guide)
+>[TX_PVLS Widget](TX_PVLS-Widget)
 
-> [Setting up from scratch](#)
+>[Testing the Indicator calculation](Testing-Guide)
 
-> [Using our demo servers](#)
+>[Setting up from scratch](#)
+
+>[Using our demo servers](#)
