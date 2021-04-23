@@ -1,6 +1,6 @@
 # PLIR Reporting Widget
 
-## PLIR JS widget for the Tx_PVLS Indicator
+## PLI widget for the Tx_PVLS Indicator
 
 This is a reporting app widget capable of reading and displaying the FHIR measure resource for the TX_PVLS indicator. This widget demonstrates consumption of the FHIR Measure resource and generating the corresponding patient-level output (TX_PVLS indicator calculation) in a standard format.
 
