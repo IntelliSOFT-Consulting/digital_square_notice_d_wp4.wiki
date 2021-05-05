@@ -21,12 +21,11 @@ Once logged in, select a location.
 ![](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/raw/master/openmrs-esm-txpvls/screenshots/7.png)
 
 
-Next you should be redirected to the page shown below.
-
-![](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/raw/master/openmrs-esm-txpvls/screenshots/8.png)
+Next you should be redirected to the widget page shown below.
 
 
-To the left of the top bar, click on the menu icon to reveal the side menu as shown below
+
+Also, to the left of the top bar, click on the menu icon to reveal the side menu as shown below
 
 
 ![](https://github.com/IntelliSOFT-Consulting/digital_square_notice_d_wp4/raw/master/openmrs-esm-txpvls/screenshots/5.png)
