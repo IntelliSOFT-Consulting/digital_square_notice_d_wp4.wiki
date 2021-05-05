@@ -23,8 +23,6 @@ Once logged in, select a location.
 
 Next you should be redirected to the widget page shown below.
 
-
-
 Also, to the left of the top bar, click on the menu icon to reveal the side menu as shown below
 
 
