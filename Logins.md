@@ -30,7 +30,7 @@ password: intrahealth
 
 Version
 
-URL: http://45.33.84.72:8095
+URL: http://ds.nd.hie.intellisoftkenya.com:8095
 
 The end-point is secured via OAUTH2 authentication. To generate an authentication token, post the following credentials to the `/login` endpoint:
 ``` 
