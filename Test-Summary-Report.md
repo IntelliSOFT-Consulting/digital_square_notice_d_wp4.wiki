@@ -5,15 +5,21 @@ The Notice D Bahmni Support for Patient-Indicator Level Reporting system testing
 The following processes were In scope and were validated:  
   
 1. **Bahmni (Point of Care).**  
-Patient registration: Add and edit operations  
+Patient registration: Search an existing patient, Create a new patient and Add new patients’ demographic details.   
+Clinical encounters: Start patient visit, Submit lab order (Viral Load test), Submit lab results     
+Confirm that clinical observations (HIV Viral Loads) are being posted to the HAPI FHIR server through Atom feeds.     
+2. **Bahmni Debezium setup**   
+Patient registration: Add and edit operations   
 Clinical encounters: Start patient visit, submit lab order (Viral Load test), submit lab results   
-2. **OpenHIM (Interoperability Layer)**  
+Clinical encounters: Verify that clinical observations (HIV Viral Loads) are being posted to the HAPI FHIR server through the Debezium.   
+3. **OpenHIM (Interoperability Layer)**  
 Patient registration: Confirm that add and edit operations are being posted to OpenHIM   
-Clinical encounters: Confirm that clinical encounters are being posted to OpenHIM   
-3. **OpenCR (Client registry)**  
-Patient registration; Add and edit operations  
+Clinical encounters: Confirm that clinical encounters are being posted to OpenHIM    
 4. **HAPI FHIR (Shared Health Record)**  
-Clinical encounters: Confirm that clinical observations (HIV Viral Loads) are being posted to the HAPI FHIR server.  
+Clinical encounters: Confirm that clinical observations (HIV Viral Loads) are being posted to the HAPI FHIR server.    
+5. **TX_PVLS Widget**   
+Verify the consumption of the FHIR Measure resource and generation of the corresponding patient-level output (TX_PVLS indicator calculation) in a standard format.
+
 
 ### Test Methodology
 ##### Test documents
@@ -26,13 +32,3 @@ Clinical encounters: Confirm that clinical observations (HIV Viral Loads) are be
 
 #### Defect Management
 The defects encountered during execution were identified and logged in the Bug Report Documents. To ease tracking of the bugs’ status throughout the testing cycle, a status field is provided and updated as relevant during testing and development.
-
-### Findings
-#### Final Defect Summary
-The following bugs were encountered during test execution and currently being worked on by the development team:  
-1. The system has form fields in a foreign language - Open
-2. OpenCR - Not getting results on OpenCR when searching for patients that have been created in Bahmni - Open
-3. HAPI FHIR - Viral load responses not appearing - Open
-
-
-
