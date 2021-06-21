@@ -14,7 +14,7 @@
 
 1. Clone the openmrs-fhir-analytics from the openmrs repository.
 
-   Use the following url “https://github.com/mozzy11/openmrs-fhir-analytics”
+   Use the following url “https://github.com/GoogleCloudPlatform/openmrs-fhir-analytics.git”
 
 2. Use the commands “mvn clean install” to clean and compile the “openmrs-fhir-analytics” module. 
    * Make sure that the process is complete and without errors.
